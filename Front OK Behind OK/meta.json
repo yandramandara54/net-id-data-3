@@ -1,0 +1,28 @@
+{
+  "title": "Front OK Behind OK",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Front OK Behind OK.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Front OK Behind OK.Indonesian [Original] (forced).srt",
+      "cues": 114,
+      "default": true
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Front OK Behind OK.English.srt",
+      "cues": 1087,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T11:19:32Z"
+}
